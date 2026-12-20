@@ -1,0 +1,17 @@
+{
+  "name": "complex-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for IQ City Complex landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "complex_wasm_bg.wasm",
+    "complex_wasm.js",
+    "complex_wasm.d.ts"
+  ],
+  "main": "complex_wasm.js",
+  "types": "complex_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
